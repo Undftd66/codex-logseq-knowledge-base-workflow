@@ -1,0 +1,4 @@
+interface:
+  display_name: "Survey Synthesis"
+  short_description: "Write survey articles from wiki"
+  default_prompt: "Use $logseq-survey-synthesis to synthesize multiple Logseq wiki pages into a higher-level survey article with clear backlinks."

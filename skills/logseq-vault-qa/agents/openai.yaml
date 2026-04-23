@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vault QA"
+  short_description: "Search vault first, web second"
+  default_prompt: "Use $logseq-vault-qa to answer questions in this Logseq vault by searching local wiki pages first, raw notes second, and external sources only when the vault is insufficient."
+policy:
+  allow_implicit_invocation: false

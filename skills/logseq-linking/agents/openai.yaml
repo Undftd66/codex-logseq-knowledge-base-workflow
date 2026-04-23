@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logseq Linking"
+  short_description: "Check Logseq refs and links"
+  default_prompt: "Use $logseq-linking to write or revise Logseq wiki pages with valid Logseq page references and a final ref check."

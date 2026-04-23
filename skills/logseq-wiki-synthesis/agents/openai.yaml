@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wiki Synthesis"
+  short_description: "Write linked Logseq wiki pages"
+  default_prompt: "Use $logseq-wiki-synthesis to turn captured raw sources into source-backed Logseq wiki pages with graph-native links."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Snapshot"
+  short_description: "Capture durable raw sources"
+  default_prompt: "Use $logseq-source-snapshot to collect authoritative sources for a Logseq topic and persist durable raw notes with staleness metadata."
